@@ -16,8 +16,8 @@ const OlimpSec = () => {
                         <p>MATEMATICA</p>
                         <ul className="list-unstyled">
                             <li><a className="btn btn-primary disabled shadow w-100" href="#" target="_blank" title="OLIMPIADA INTERNA DE matematica, categoría A: (5to y 6to de primaria).">CATEG. A</a></li><p />
-                            <li><a className="btn btn-primary shadow w-100" href="https://docs.google.com/forms/d/e/1FAIpQLScnh0_s0foB9zyal8WmLcwGTLnfCnCe95u6ilsDc3EZq1SeTA/viewform" target="_blank" title="OLIMPIADA INTERNA DE MATEMATICA-CENTRO EDUCATIVO SANTO CURA DE ARS">CATEG. B</a></li><p />
-                            <li><a className="btn btn-primary shadow w-100" href="https://docs.google.com/forms/d/e/1FAIpQLSdjSXwO6ZAlvq7RO6m7a81rgmJpEI2SGAcosXqQQkzpbY0DLA/viewform?usp=header" target="_blank" title="OLIMPIADA INTERNA DE MATEMATICA-CENTRO EDUCATIVO SANTO CURA DE ARS">CATEG. C</a></li><p />
+                            <li><a className="btn btn-primary disabled shadow w-100" href="https://docs.google.com/forms/d/e/1FAIpQLScnh0_s0foB9zyal8WmLcwGTLnfCnCe95u6ilsDc3EZq1SeTA/viewform" target="_blank" title="OLIMPIADA INTERNA DE MATEMATICA-CENTRO EDUCATIVO SANTO CURA DE ARS">CATEG. B</a></li><p />
+                            <li><a className="btn btn-primary disabled shadow w-100" href="https://docs.google.com/forms/d/e/1FAIpQLSdjSXwO6ZAlvq7RO6m7a81rgmJpEI2SGAcosXqQQkzpbY0DLA/viewform?usp=header" target="_blank" title="OLIMPIADA INTERNA DE MATEMATICA-CENTRO EDUCATIVO SANTO CURA DE ARS">CATEG. C</a></li><p />
                             <li><a className="btn btn-primary disabled shadow w-100" href="#" target="_blank" title="OLIMPIADA INTERNA DE MATEMATICA-CENTRO EDUCATIVO SANTO CURA DE ARS">CATEG. D</a></li><p />
                         </ul>
                     </div>
